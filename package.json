@@ -1,0 +1,14 @@
+{
+  "name": "chatybot-ws",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "twilio": "^5.0.0"
+  }
+}
